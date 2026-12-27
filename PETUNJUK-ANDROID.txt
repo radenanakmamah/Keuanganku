@@ -1,0 +1,19 @@
+KEUANGAN KU PWA - INSTAL DARI HP ANDROID
+
+Paket ini adalah situs PWA, bukan APK. Agar tombol instal muncul, file harus dihosting melalui HTTPS.
+
+Cara sederhana memakai GitHub dari HP:
+1. Buka github.com di Chrome dan masuk/daftar akun.
+2. Buat repository baru bernama keuangan-ku. Pilih Public.
+3. Upload semua isi folder paket ini (index.html, manifest.json, sw.js, folder icons).
+4. Buka Settings > Pages pada repository.
+5. Pada Build and deployment pilih Deploy from a branch, branch main, folder /(root), lalu Save.
+6. Tunggu alamat situs GitHub Pages muncul.
+7. Buka alamat tersebut di Chrome Android.
+8. Pilih menu ⋮ > Install app atau Add to Home screen.
+
+Catatan:
+- Transaksi disimpan di penyimpanan browser pada perangkat ini.
+- Gunakan menu Cadangkan data secara berkala.
+- Jangan hapus data browser jika belum membuat cadangan.
+- Ini PWA, bukan APK Android native.
